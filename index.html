@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PharmaIntellect Pakistan | Bridging the gap between pharmacy school and the real world</title>
+    <meta name="description" content="Free pharmacy education content, career guidance, and community for PharmD students in Pakistan.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+    <!-- Custom Pill Cursor -->
+    <div id="pill-cursor"></div>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-content">
+            <div class="logo-placeholder pulsing-glow">
+                <video autoplay muted loop playsinline id="preloader-video">
+                    <source src="assets/logo-animation.mp4" type="video/mp4">
+                </video>
+            </div>
+            <h1 class="brand-name">PHARMAINTELLECT</h1>
+            <h2 class="brand-region">Pakistan</h2>
+            <div class="loading-bar-container">
+                <div class="loading-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Background Particles -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container nav-wrapper">
+            <a href="#home" class="logo-link">
+                <div class="nav-logo">
+                    <img src="assets/logo.png" alt="PharmaIntellect Logo" class="logo-img">
+                </div>
+                <span class="brand-text">PharmaIntellect <span class="accent">PK</span></span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#home" class="active" data-section="home">Home</a></li>
+                <li><a href="#blog" data-section="blog">Blog</a></li>
+                <li><a href="#careers" data-section="careers">Careers</a></li>
+                <li><a href="#about" data-section="about">About</a></li>
+                <li><a href="#contact" data-section="contact">Contact</a></li>
+            </ul>
+
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay">
+        <ul class="mobile-nav-links">
+            <li><a href="#home" data-section="home">Home</a></li>
+            <li><a href="#blog" data-section="blog">Blog</a></li>
+            <li><a href="#careers" data-section="careers">Careers</a></li>
+            <li><a href="#about" data-section="about">About</a></li>
+            <li><a href="#contact" data-section="contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <main>
+        <!-- PAGE 1: HOME -->
+        <section id="home" class="page-section active">
+            <div class="container hero-container">
+                <div class="hero-visual reveal">
+                    <div class="hero-logo-wrapper">
+                        <div class="decorative-ring ring-1"></div>
+                        <div class="decorative-ring ring-2"></div>
+                        <div class="hero-logo-inner pulsing-glow">
+                            <video autoplay muted loop playsinline class="hero-video">
+                                <source src="assets/logo-animation.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-content reveal">
+                    <span class="badge">🇵🇰 Pakistan's #1 Pharmacy Education Platform</span>
+                    <h1>Bridging the gap between pharmacy school and the <span class="gradient-text">real world</span></h1>
+                    <p>Empowering PharmD students across Pakistan with clinical insights, industry knowledge, and career roadmaps that aren't taught in classrooms.</p>
+                    <div class="hero-btns">
+                        <a href="#blog" class="btn btn-primary shimmer" data-section="blog">Explore Resources</a>
+                        <a href="#careers" class="btn btn-outline" data-section="careers">Career Guidance</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container features-section">
+                <div class="section-grid">
+                    <div class="feature-card reveal">
+                        <div class="card-icon rotating-icon">📚</div>
+                        <h3>Learn Free</h3>
+                        <p>Access high-quality clinical notes, drug monographs, and exam prep materials designed specifically for the Pakistani curriculum.</p>
+                    </div>
+                    <div class="feature-card reveal">
+                        <div class="card-icon rotating-icon">🚀</div>
+                        <h3>Grow Your Career</h3>
+                        <p>From DRAP regulations to hospital residency tips, get the guidance you need to navigate the professional landscape.</p>
+                    </div>
+                    <div class="feature-card reveal">
+                        <div class="card-icon rotating-icon">🤝</div>
+                        <h3>Join Community</h3>
+                        <p>Connect with fellow pharmacy students and professionals to share knowledge and find mentorship opportunities.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container latest-resources">
+                <div class="section-header reveal">
+                    <h2>Latest Resources</h2>
+                    <p>Stay updated with the most recent additions to our platform.</p>
+                </div>
+                <div class="section-grid">
+                    <article class="blog-card reveal">
+                        <div class="blog-card-content">
+                            <span class="tag tag-clinical">Clinical Skills</span>
+                            <h3>Mastering Ward Rounds: A Guide for PharmD Interns</h3>
+                            <p>Essential tips for effective communication and clinical interventions during hospital rotations.</p>
+                            <a href="#blog" class="read-more" data-section="blog">Read more →</a>
+                        </div>
+                    </article>
+                    <article class="blog-card reveal">
+                        <div class="blog-card-content">
+                            <span class="tag tag-career">Career Guidance</span>
+                            <h3>The Future of Industrial Pharmacy in Pakistan</h3>
+                            <p>Exploring opportunities in production, QA/QC, and R&D within local pharmaceutical giants.</p>
+                            <a href="#blog" class="read-more" data-section="blog">Read more →</a>
+                        </div>
+                    </article>
+                    <article class="blog-card reveal">
+                        <div class="blog-card-content">
+                            <span class="tag tag-drug">Drug Knowledge</span>
+                            <h3>Top 50 Drugs in Pakistan: Clinical Profiles</h3>
+                            <p>A comprehensive review of the most commonly prescribed medications in Pakistani healthcare.</p>
+                            <a href="#blog" class="read-more" data-section="blog">Read more →</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="container newsletter-section reveal">
+                <div class="newsletter-card gradient-bg">
+                    <h3>Get the Weekly Intellect</h3>
+                    <p>Subscribe to our newsletter for the latest study guides and career opportunities delivered to your inbox.</p>
+                    <form id="newsletter-form" class="inline-form">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit" class="btn btn-submit">Subscribe Now</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 2: BLOG -->
+        <section id="blog" class="page-section">
+            <div class="container page-header reveal">
+                <h1>Pharmacy Insights</h1>
+                <p>Knowledge base for the modern Pakistani pharmacist.</p>
+            </div>
+
+            <div class="container blog-controls reveal">
+                <div class="search-wrapper">
+                    <input type="text" placeholder="Search articles..." id="blog-search">
+                    <button class="pill-search-btn">
+                        <svg width="24" height="12" viewBox="0 0 24 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="0.5" y="0.5" width="23" height="11" rx="5.5" stroke="currentColor"/>
+                            <line x1="12" y1="0" x2="12" y2="12" stroke="currentColor"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="filter-pills">
+                    <button class="filter-pill active">All</button>
+                    <button class="filter-pill">AI in Pharmacy</button>
+                    <button class="filter-pill">Career Guidance</button>
+                    <button class="filter-pill">Clinical Skills</button>
+                    <button class="filter-pill">Drug Knowledge</button>
+                    <button class="filter-pill">Student Life</button>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="blog-grid">
+                    <!-- 6 post cards -->
+                    <article class="blog-card reveal">
+                        <div class="blog-card-content">
+                            <div class="card-icon-small">🏥</div>
+                            <span class="tag tag-clinical">Clinical Skills</span>
+                            <h3>Antibiotic Stewardship in Pakistani Hospitals</h3>
+                            <p>How pharmacists can lead the fight against antimicrobial resistance in local settings.</p>
+                            <a href="#" class="read-more">Read more →</a>
+                        </div>
+                    </article>
+                    <article class="blog-card reveal">
+                        <div class="blog-card-content">
+                            <div class="card-icon-small">🤖</div>
+                            <span class="tag tag-ai">AI in Pharmacy</span>
+                            <h3>AI-Driven Drug Discovery: Impact on Pakistan</h3>
+                            <p>Will the global shift towards AI change the landscape for local pharmaceutical R&D?</p>
+                            <a href="#" class="read-more">Read more →</a>
+                        </div>
+                    </article>
+                    <article class="blog-card reveal">
+                        <div class="blog-card-content">
+                            <div class="card-icon-small">⚖️</div>
+                            <span class="tag tag-drug">Drug Knowledge</span>
+                            <h3>DRAP Regulations 2024: What You Need to Know</h3>
+                            <p>A simplified guide to the latest regulatory changes affecting drug registration in Pakistan.</p>
+                            <a href="#" class="read-more">Read more →</a>
+                        </div>
+                    </article>
+                    <article class="blog-card reveal">
+                        <div class="blog-card-content">
+                            <div class="card-icon-small">🎓</div>
+                            <span class="tag tag-student">Student Life</span>
+                            <h3>Crushing the NTS GAT for M.Phil Pharmacy</h3>
+                            <p>A proven strategy and study plan for students aiming for postgraduate studies.</p>
+                            <a href="#" class="read-more">Read more →</a>
+                        </div>
+                    </article>
+                    <article class="blog-card reveal">
+                        <div class="blog-card-content">
+                            <div class="card-icon-small">💼</div>
+                            <span class="tag tag-career">Career Guidance</span>
+                            <h3>Pharmacovigilance: A Growing Field in Pakistan</h3>
+                            <p>Why PV is becoming a top career choice for new PharmD graduates in the industry.</p>
+                            <a href="#" class="read-more">Read more →</a>
+                        </div>
+                    </article>
+                    <article class="blog-card reveal">
+                        <div class="blog-card-content">
+                            <div class="card-icon-small">💊</div>
+                            <span class="tag tag-clinical">Clinical Skills</span>
+                            <h3>Diabetes Management: The Pharmacist's Role</h3>
+                            <p>Practical counseling tips for Pakistani patients on insulin and oral hypoglycemics.</p>
+                            <a href="#" class="read-more">Read more →</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 3: CAREERS -->
+        <section id="careers" class="page-section">
+            <div class="container page-header reveal">
+                <h1>Career Pathfinders</h1>
+                <p>Navigate your professional journey with expert insights.</p>
+            </div>
+
+            <div class="container career-list">
+                <div class="career-card reveal">
+                    <div class="career-icon">🏥</div>
+                    <div class="career-info">
+                        <h3>Hospital Pharmacy</h3>
+                        <p>Join clinical teams in leading hospitals like Shaukat Khanum or AKU. Focus on patient care and clinical interventions.</p>
+                        <div class="skill-tags">
+                            <span>Clinical Pharmacy</span>
+                            <span>Patient Counseling</span>
+                            <span>Ward Rounds</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="career-card reveal">
+                    <div class="career-icon">🏪</div>
+                    <div class="career-info">
+                        <h3>Community Pharmacy</h3>
+                        <p>Manage retail pharmacy operations, provide primary care, and build community trust in chains like Fazal Din or D.Watson.</p>
+                        <div class="skill-tags">
+                            <span>Management</span>
+                            <span>Inventory Control</span>
+                            <span>Patient Education</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="career-card reveal">
+                    <div class="career-icon">🏭</div>
+                    <div class="career-info">
+                        <h3>Pharmaceutical Industry</h3>
+                        <p>Work in production, quality control, or marketing for multinational and local giants like GSK, Getz, or Searle.</p>
+                        <div class="skill-tags">
+                            <span>Manufacturing</span>
+                            <span>Quality Assurance</span>
+                            <span>Pharma Marketing</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="career-card reveal">
+                    <div class="career-icon">⚖️</div>
+                    <div class="career-info">
+                        <h3>Regulatory Affairs / DRAP</h3>
+                        <p>Ensure drug safety and compliance with the Drug Regulatory Authority of Pakistan (DRAP) standards.</p>
+                        <div class="skill-tags">
+                            <span>Compliance</span>
+                            <span>Legal Framework</span>
+                            <span>Drug Licensing</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="career-card reveal">
+                    <div class="career-info">
+                        <h3>International Pharmacy</h3>
+                        <p>Explore licensing exams and career opportunities in the USA (FPGEE), UK (OSPAP), or Middle East (DHA/MOH).</p>
+                        <div class="skill-tags">
+                            <span>FPGEE/KAPS</span>
+                            <span>Global Standards</span>
+                            <span>Residency Abroad</span>
+                        </div>
+                        <div class="career-icon">🌍</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container career-cta reveal">
+                <div class="cta-banner">
+                    <h3>Download Free PharmD Career Roadmap</h3>
+                    <p>A step-by-step guide for every year of your PharmD journey.</p>
+                    <form id="career-form" class="inline-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit" class="btn btn-primary shimmer">Get My Roadmap</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 4: ABOUT -->
+        <section id="about" class="page-section">
+            <div class="container page-header reveal">
+                <h1 class="typewriter">About Us</h1>
+                <p>Learn more about our mission and the team behind PharmaIntellect.</p>
+            </div>
+
+            <div class="container mission-section reveal">
+                <div class="mission-card breathing-bg">
+                    <h2>Our Mission</h2>
+                    <p>To bridge the critical gap between academic pharmacy education and the rapidly evolving professional landscape in Pakistan, fostering a generation of pharmacists who are globally competitive and clinically excellent.</p>
+                </div>
+            </div>
+
+            <div class="container stats-section">
+                <div class="stats-grid">
+                    <div class="stat-item reveal">
+                        <span class="stat-number" data-target="8">0</span>
+                        <span class="stat-label">Content Pillars</span>
+                    </div>
+                    <div class="stat-item reveal">
+                        <span class="stat-number" data-target="3">0</span>
+                        <span class="stat-label">Platforms</span>
+                    </div>
+                    <div class="stat-item reveal">
+                        <span class="stat-number" data-target="100">0</span><span class="stat-suffix">%</span>
+                        <span class="stat-label">Free Content</span>
+                    </div>
+                    <div class="stat-item reveal">
+                        <span class="stat-number" data-target="1">0</span>
+                        <span class="stat-label">Mission</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container offer-section">
+                <div class="section-header reveal">
+                    <h2>What We Offer</h2>
+                </div>
+                <div class="section-grid">
+                    <div class="offer-card reveal">
+                        <h3>Clinical Mastery</h3>
+                        <p>Practical guides on pharmacotherapy and clinical interventions for the Pakistani healthcare context.</p>
+                    </div>
+                    <div class="offer-card reveal">
+                        <h3>Industry Insights</h3>
+                        <p>Deep dives into the pharmaceutical industry, from manufacturing to regulatory compliance.</p>
+                    </div>
+                    <div class="offer-card reveal">
+                        <h3>Career Coaching</h3>
+                        <p>Personalized guidance on CV building, interview prep, and navigating job opportunities.</p>
+                    </div>
+                    <div class="offer-card reveal">
+                        <h3>Exam Preparation</h3>
+                        <p>Resources for professional licensing exams and postgraduate entrance tests.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container team-section">
+                <div class="section-header reveal">
+                    <h2>Our Team</h2>
+                </div>
+                <div class="team-grid">
+                    <div class="team-card reveal">
+                        <div class="avatar-placeholder"></div>
+                        <h3>Dr. Ahmed Khan</h3>
+                        <p>Founder & Clinical Lead</p>
+                    </div>
+                    <div class="team-card reveal">
+                        <div class="avatar-placeholder"></div>
+                        <h3>Dr. Sara Ahmed</h3>
+                        <p>Industry Consultant</p>
+                    </div>
+                    <div class="team-card reveal">
+                        <div class="avatar-placeholder"></div>
+                        <h3>Dr. Bilal Sheikh</h3>
+                        <p>Community Outreach</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 5: CONTACT -->
+        <section id="contact" class="page-section">
+            <div class="container page-header reveal">
+                <h1>Get in Touch</h1>
+                <p>Have questions or want to collaborate? We're here to help.</p>
+            </div>
+
+            <div class="container contact-container">
+                <div class="contact-card reveal">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="Your email address" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject" name="subject" required>
+                                <option value="" disabled selected>Select a subject</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="collaboration">Collaboration</option>
+                                <option value="content">Content Suggestion</option>
+                                <option value="career">Career Advice</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="How can we help you?" required></textarea>
+                        </div>
+                        <button type="submit" id="contact-submit" class="btn btn-primary shimmer">Send Message</button>
+                    </form>
+                    
+                    <div class="contact-note">
+                        <p>Note: No WhatsApp or phone — email only.</p>
+                    </div>
+
+                    <div class="social-links-row">
+                        <a href="#" class="social-icon">LinkedIn</a>
+                        <a href="#" class="social-icon">Twitter</a>
+                        <a href="#" class="social-icon">Instagram</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <div class="container footer-wrapper">
+            <div class="footer-info">
+                <div class="footer-logo">
+                    <span class="brand-text">PharmaIntellect <span class="accent">PK</span></span>
+                </div>
+                <p class="tagline">Bridging the gap between pharmacy school and the real world</p>
+            </div>
+            <div class="footer-bottom">
+                <div class="social-icons">
+                    <!-- Social icons placeholders -->
+                    <a href="#" class="social-link">FB</a>
+                    <a href="#" class="social-link">LI</a>
+                    <a href="#" class="social-link">IG</a>
+                </div>
+                <p class="copyright">&copy; 2026 PharmaIntellect Pakistan. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
